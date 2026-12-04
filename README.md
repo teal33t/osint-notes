@@ -626,7 +626,7 @@ Investigation directory — tools, feeds, and sources.
 
 ### Aviation
 
-*29 entries* · [back to directory](#directory)
+*30 entries* · [back to directory](#directory)
 
 | Resource | About |
 |---|---|
@@ -657,6 +657,7 @@ Investigation directory — tools, feeds, and sources.
 | [OpenSky Aircraft DB](https://opensky-network.org/datasets/#metadata/) | Registered aircraft database (samples) |
 | [Planespotters](https://www.planespotters.net/) | Civil aviation spotting and aircraft registry |
 | [RadarBox24](https://www.radarbox24.com/) | Real-time flight tracking and analytics |
+| [SkyLink API](https://skylinkapi.com) | Aviation data API: ADS-B positions, flight status, weather and NOTAMs |
 | [UAS Vision](https://www.uasvision.com/about) | News and resources on unmanned aerial systems |
 | [Wikipedia Aircraft Registration Prefixes](https://en.wikipedia.org/wiki/List_of_aircraft_registration_prefixes) | List of aircraft registration country prefixes |
 
