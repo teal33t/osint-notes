@@ -846,6 +846,7 @@ Investigation directory — tools, feeds, and sources.
 | [Isle of Man](http://www.gov.im/ded/companies/companiesregistry.xml) | Companies Registry |
 | [Italy](https://italianbusinessregister.it/en/home) | Italian Business Register |
 | [Jersey](http://www.jerseyfsc.org/registry/) | Companies Registry (Jersey FSC) |
+| [Kausate](https://kausate.com/) | Real-time company data from official registers worldwide (commercial) |
 | [Kompass](https://www.kompass.com/) | Global B2B company directory |
 | [Kosovo](https://aleph.occrp.org/datasets/2747) | Company Register Dataset (OCCRP Aleph) |
 | [Latvia](http://www.ur.gov.lv/?v=en) | Register of Enterprises |
