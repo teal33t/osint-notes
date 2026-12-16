@@ -152,6 +152,7 @@ Investigation directory — tools, feeds, and sources.
 | [GitHub Tending RSS](https://mshibanami.github.io/GitHubTrendingRSS/) | RSS feed trending topics |
 | [GitHub Username Search Engine](https://jonnygovish.github.io/Github-username-search-engine/) | Does what the name says |
 | [Hootsuite](https://www.hootsuite.com/) | Social media management and monitoring platform |
+| [IGDataHub](https://igdatahub.com/) | Instagram profile analytics: followers, engagement rate, top posts and follower export |
 | [ImgInn](https://imginn.com/) | Story and photo viewer |
 | [InstaDP](https://instastoriesviewer.com/instadp/) | View and download profile pictures |
 | [instaloader/instaloader](https://github.com/instaloader/instaloader) | Download posts, stories, metadata |
