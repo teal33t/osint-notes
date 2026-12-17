@@ -17,7 +17,7 @@ Investigation directory — tools, feeds, and sources.
 | Area | Jump |
 |---|---|
 | 👤 **People & Identity** (64) | [Email Investigation](#email-investigation) · [Usernames & People Search](#usernames-people-search) · [Documents & Files](#documents-files) |
-| 📱 **Social & Messaging** (277) | [Social Media Tools](#social-media-tools) · [X (Twitter) Accounts](#x-twitter-accounts) · [Telegram](#telegram) · [Discord](#discord) |
+| 📱 **Social & Messaging** (278) | [Social Media Tools](#social-media-tools) · [X (Twitter) Accounts](#x-twitter-accounts) · [Telegram](#telegram) · [Discord](#discord) |
 | 🌐 **Network & Web** (249) | [Search Engines](#search-engines) · [Domains, IPs & Infrastructure](#domains-ips-infrastructure) · [Website Monitoring & Archives](#website-monitoring-archives) |
 | 🗺️ **Geospatial & Movement** (124) | [Maps & Geolocation](#maps-geolocation) · [Aviation](#aviation) · [Maritime](#maritime) · [Railways](#railways) |
 | 🖼️ **Media** (64) | [Images, Video & Forensics](#images-video-forensics) · [News & Media](#news-media) |
@@ -121,7 +121,7 @@ Investigation directory — tools, feeds, and sources.
 
 ### Social Media Tools
 
-*73 entries* · [back to directory](#directory)
+*74 entries* · [back to directory](#directory)
 
 | Resource | About |
 |---|---|
@@ -149,6 +149,7 @@ Investigation directory — tools, feeds, and sources.
 | [Flickr API](https://www.flickr.com/services/api/) | Photo metadata |
 | [Foller](https://foller.me/) | Analyze Twitter account topics & activity |
 | [GeoSocial Footprint](http://geosocialfootprint.com/) | A geosocial footprint is the combined bits of location information that a user… |
+| [GetYouTubeTranscript](https://getyoutubetranscript.com) | Gets a YouTube video's transcript with timestamps, exportable as TXT, SRT, CSV or JSON (freemium) |
 | [GitHub Tending RSS](https://mshibanami.github.io/GitHubTrendingRSS/) | RSS feed trending topics |
 | [GitHub Username Search Engine](https://jonnygovish.github.io/Github-username-search-engine/) | Does what the name says |
 | [Hootsuite](https://www.hootsuite.com/) | Social media management and monitoring platform |
