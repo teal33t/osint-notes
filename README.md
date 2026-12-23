@@ -977,6 +977,7 @@ Investigation directory — tools, feeds, and sources.
 | [PhishTank](https://phishtank.org/) | Community phishing URL repository (overlaps phishing but also feed source) |
 | [Procmon](https://learn.microsoft.com/en-us/sysinternals/downloads/procmon) | Real-time monitoring of file, registry, and process activity |
 | [Remnux](https://remnux.org/) | Linux distribution for reverse engineering and malware analysis |
+| [Scanify](https://scanify.to/) | Checks a link, file or IP address for phishing and malware |
 | [SilentPush](https://silentpush.com) | Track, monitor and counteract global threat activity. |
 | [Spamhaus](https://www.spamhaus.org/) | Blocklists for IPs, domains, and spam sources |
 | [ThreatConnect](https://threatconnect.com/) | Commercial CTI platform with automation and analytics |
