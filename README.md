@@ -429,6 +429,7 @@ Investigation directory — tools, feeds, and sources.
 | [MaxMind Demo](https://www.maxmind.com/en/geoip-web-services-demo) | IP geolocation data solution, with IP intelligence and proxy detection. |
 | [MX Toolbox](https://mxtoolbox.com/) | This test will list MX records for a domain in priority order. |
 | [My-Ip-Neighbors](http://www.my-ip-neighbors.com/) | — |
+| [NetAPI](https://netapi.com/datasets-all-domains/) | Daily datasets of all registered domains in 1,400+ TLDs with nameservers, IP, registrar and WHOIS dates, plus the domains registered in the last 24 hours. |
 | [Netcraft](https://toolbar.netcraft.com/site_report) | Site reports and hosting analysis |
 | [NetworkMiner](https://www.netresec.com/?page=Networkminer) | NetworkMiner is an open source network forensics tool that extracts artifacts, such… |
 | [nixintel/urldater](https://github.com/nixintel/urldater) | Nifty tool to check age of website |
