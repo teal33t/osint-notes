@@ -371,6 +371,7 @@ Investigation directory — tools, feeds, and sources.
 | Resource | About |
 |---|---|
 | [AFRINIC](https://afrinic.net) | Africa IP registry |
+| [AnonymFlow DNS leak test](https://www.anonymflow.com/en/tools/dns-leak-test) | Names the DNS resolvers that actually answer your queries (4 single-use lookups), to spot a VPN DNS leak |
 | [APNIC](https://apnic.net) | Asia-Pacific IP registry |
 | [Apnic WhoWas](https://www.apnic.net/static/whowas-ui/) | Historical Asia-Pacific domains |
 | [ARIN](https://arin.net) | North America IP registry |
