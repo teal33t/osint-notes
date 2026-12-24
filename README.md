@@ -53,6 +53,7 @@ Investigation directory — tools, feeds, and sources.
 | [Urlscan](https://urlscan.io/) | Sandbox and visualize web requests from a URL |
 | [VerifyEmail](https://tools.emailhippo.com/) | Verify the validity of an email address |
 | [Voila Norbert](https://www.voilanorbert.com/) | Voila Norbert uses a combination of highly effective methods to always find the… |
+| [ZeroBounce](https://www.zerobounce.net/) | Email validation: flags invalid, catch-all, spam-trap, disposable and role addresses. |
 
 ### Usernames & People Search
 
