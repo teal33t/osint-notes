@@ -762,6 +762,7 @@ Investigation directory — tools, feeds, and sources.
 | [Online OCR](https://www.sodapdf.com/ocr-pdf/) | 1. |
 | [Onlineocr](https://www.onlineocr.net/) | Picture to text converter allows you to extract text from image or convert PDF to… |
 | [PimEyes](https://pimeyes.com/) | Face search engine (commercial) |
+| [Priviy Metadata Viewer](https://www.priviy.com/en/metadata-viewer) | Reads EXIF, GPS and camera data in the browser (no upload) and exports a stripped copy |
 | [SauceNAO](https://saucenao.com/) | SauceNAO reverse image search engine. |
 | [SaveFrom.net](https://us.savefrom.net/) | Quick video download service |
 | [SmugMug Search](https://www.smugmug.com/search) | SmugMug image search. |
