@@ -4,7 +4,7 @@
 
 Investigation directory — tools, feeds, and sources.
 
-`1138` clearnet &nbsp;·&nbsp; `183` onion &nbsp;·&nbsp; August 2026
+`1146` clearnet &nbsp;·&nbsp; `131` onion &nbsp;·&nbsp; December 2026
 
 </div>
 
@@ -16,14 +16,14 @@ Investigation directory — tools, feeds, and sources.
 
 | Area | Jump |
 |---|---|
-| 👤 **People & Identity** (64) | [Email Investigation](#email-investigation) · [Usernames & People Search](#usernames-people-search) · [Documents & Files](#documents-files) |
+| 👤 **People & Identity** (66) | [Email Investigation](#email-investigation) · [Usernames & People Search](#usernames--people-search) · [Documents & Files](#documents--files) |
 | 📱 **Social & Messaging** (278) | [Social Media Tools](#social-media-tools) · [X (Twitter) Accounts](#x-twitter-accounts) · [Telegram](#telegram) · [Discord](#discord) |
-| 🌐 **Network & Web** (249) | [Search Engines](#search-engines) · [Domains, IPs & Infrastructure](#domains-ips-infrastructure) · [Website Monitoring & Archives](#website-monitoring-archives) |
-| 🗺️ **Geospatial & Movement** (124) | [Maps & Geolocation](#maps-geolocation) · [Aviation](#aviation) · [Maritime](#maritime) · [Railways](#railways) |
-| 🖼️ **Media** (65) | [Images, Video & Forensics](#images-video-forensics) · [News & Media](#news-media) |
-| ⚖️ **Organizations & Records** (99) | [Business & Company Intelligence](#business-company-intelligence) · [Government & Legal](#government-legal) · [Academic & Research](#academic-research) |
-| 🛡️ **Threat Intelligence** (287) | [Malware, CTI & Feeds](#malware-cti-feeds) · [Forums](#forums) · [Tor & Hidden Services](#tor-hidden-services) |
-| 📚 **Reference** (156) | [Automation, Recon & AI](#automation-recon-ai) · [Communications & SIGINT](#communications-sigint) · [Reporting & Visualization](#reporting-visualization) · [Learning & Collections](#learning-collections) |
+| 🌐 **Network & Web** (250) | [Search Engines](#search-engines) · [Domains, IPs & Infrastructure](#domains-ips--infrastructure) · [Website Monitoring & Archives](#website-monitoring--archives) |
+| 🗺️ **Geospatial & Movement** (126) | [Maps & Geolocation](#maps--geolocation) · [Aviation](#aviation) · [Maritime](#maritime) · [Railways](#railways) |
+| 🖼️ **Media** (65) | [Images, Video & Forensics](#images-video--forensics) · [News & Media](#news--media) |
+| ⚖️ **Organizations & Records** (100) | [Business & Company Intelligence](#business--company-intelligence) · [Government & Legal](#government--legal) · [Academic & Research](#academic--research) |
+| 🛡️ **Threat Intelligence** (240) | [Malware, CTI & Feeds](#malware-cti--feeds) · [Forums](#forums) · [Tor & Hidden Services](#tor--hidden-services) |
+| 📚 **Reference** (152) | [Automation, Recon & AI](#automation-recon--ai) · [Communications & SIGINT](#communications--sigint) · [Reporting & Visualization](#reporting--visualization) · [Learning & Collections](#learning--collections) |
 
 ---
 
@@ -31,7 +31,7 @@ Investigation directory — tools, feeds, and sources.
 
 ### Email Investigation
 
-*17 entries* · [back to directory](#directory)
+*19 entries* · [back to directory](#directory)
 
 | Resource | About |
 |---|---|
@@ -122,7 +122,7 @@ Investigation directory — tools, feeds, and sources.
 
 ### Social Media Tools
 
-*74 entries* · [back to directory](#directory)
+*75 entries* · [back to directory](#directory)
 
 | Resource | About |
 |---|---|
@@ -278,18 +278,18 @@ Investigation directory — tools, feeds, and sources.
 
 ### Discord
 
-*27 entries* · [back to directory](#directory)
+*26 entries* · [back to directory](#directory)
 
 <table>
 <tr><td width="33%"><a href="https://discord.com/invite/yyGJKXqUF6">Abyss chat</a></td><td width="33%"><a href="https://discord.com/invite/gWvJWSBfmQ">BlackatAk</a></td><td width="33%"><a href="https://discord.com/channels/559875483295154188/662378446982217728">Bounty Hunters</a></td></tr>
-<tr><td width="33%">🧅 <a href="https://6osydz3blmetctlzkdiiaxlcccs7wfy2zkvzyxlstdkkgj2pjqkjqgad.onion">Coolsite</a></td><td width="33%"><a href="https://discord.com/channels/1172911636969955348/1172943902144204812">Coolsite</a></td><td width="33%"><a href="https://discord.com/channels/1371093150336159877/1371093384500088886">Dark Forum</a></td></tr>
-<tr><td width="33%"><a href="https://discord.com/channels/730059716931223613/channel-browser">David Bombal</a></td><td width="33%"><a href="https://disboard.org/">Disboard</a></td><td width="33%"><a href="https://discord.id/">Discord Lookup</a></td></tr>
-<tr><td width="33%"><a href="https://discord.com/invite/ffWabPn">endchan</a></td><td width="33%"><a href="https://guild.xyz/">Guild</a></td><td width="33%"><a href="https://discord.com/channels/1138548626491199519/1158090474331066429">Hack Theory</a></td></tr>
-<tr><td width="33%"><a href="https://discord.com/channels/193774599719223297/971770945306001408">Hack This Site</a></td><td width="33%"><a href="https://discord.com/channels/882596103629983745/891354502391820348">Hacker gang</a></td><td width="33%"><a href="https://discord.com/channels/673639066822115369/758320741023350865">Insider Pride</a></td></tr>
-<tr><td width="33%"><a href="https://discord.com/invite/lzt">LolzTeam</a></td><td width="33%"><a href="https://discord.com/channels/688852585071116289/722911724952485949">Major League hacking</a></td><td width="33%"><a href="https://discord.com/invite/mlh">Major League Hacking Community</a></td></tr>
-<tr><td width="33%"><a href="https://discord.com/channels/941942387813539850/941942388287492188/1304262586337984572">Meta4Sec</a></td><td width="33%"><a href="https://discord.com/channels/598608711186907146/598608711186907150">Nahamsec</a></td><td width="33%"><a href="https://discord.com/channels/602614977806729216/602967528628813824">Network Chunk</a></td></tr>
-<tr><td width="33%"><a href="https://discord.com/channels/284814487348051979/284814487348051979">Odili Heavy Industries</a></td><td width="33%"><a href="https://discord.com/channels/756601039053914243/1262674737528836098">OfficialhackmyVm</a></td><td width="33%"><a href="https://discord.com/channels/695528910284390400/customize-community">Red Team Village</a></td></tr>
-<tr><td width="33%"><a href="https://snowsta.mp/">Snowsta</a></td><td width="33%"><a href="https://discord.com/channels/726495265330298973/819989744871669810/819991758426472449">Spyboy Cybersec</a></td><td width="33%"><a href="https://discord.com/channels/683163342982217728/channel-browser">Tib3rius</a></td></tr>
+<tr><td width="33%"><a href="https://discord.com/channels/1172911636969955348/1172943902144204812">Coolsite</a></td><td width="33%"><a href="https://discord.com/channels/1371093150336159877/1371093384500088886">Dark Forum</a></td><td width="33%"><a href="https://discord.com/channels/730059716931223613/channel-browser">David Bombal</a></td></tr>
+<tr><td width="33%"><a href="https://disboard.org/">Disboard</a></td><td width="33%"><a href="https://discord.id/">Discord Lookup</a></td><td width="33%"><a href="https://discord.com/invite/ffWabPn">endchan</a></td></tr>
+<tr><td width="33%"><a href="https://guild.xyz/">Guild</a></td><td width="33%"><a href="https://discord.com/channels/1138548626491199519/1158090474331066429">Hack Theory</a></td><td width="33%"><a href="https://discord.com/channels/193774599719223297/971770945306001408">Hack This Site</a></td></tr>
+<tr><td width="33%"><a href="https://discord.com/channels/882596103629983745/891354502391820348">Hacker gang</a></td><td width="33%"><a href="https://discord.com/channels/673639066822115369/758320741023350865">Insider Pride</a></td><td width="33%"><a href="https://discord.com/invite/lzt">LolzTeam</a></td></tr>
+<tr><td width="33%"><a href="https://discord.com/channels/688852585071116289/722911724952485949">Major League hacking</a></td><td width="33%"><a href="https://discord.com/invite/mlh">Major League Hacking Community</a></td><td width="33%"><a href="https://discord.com/channels/941942387813539850/941942388287492188/1304262586337984572">Meta4Sec</a></td></tr>
+<tr><td width="33%"><a href="https://discord.com/channels/598608711186907146/598608711186907150">Nahamsec</a></td><td width="33%"><a href="https://discord.com/channels/602614977806729216/602967528628813824">Network Chunk</a></td><td width="33%"><a href="https://discord.com/channels/284814487348051979/284814487348051979">Odili Heavy Industries</a></td></tr>
+<tr><td width="33%"><a href="https://discord.com/channels/756601039053914243/1262674737528836098">OfficialhackmyVm</a></td><td width="33%"><a href="https://discord.com/channels/695528910284390400/customize-community">Red Team Village</a></td><td width="33%"><a href="https://snowsta.mp/">Snowsta</a></td></tr>
+<tr><td width="33%"><a href="https://discord.com/channels/726495265330298973/819989744871669810/819991758426472449">Spyboy Cybersec</a></td><td width="33%"><a href="https://discord.com/channels/683163342982217728/channel-browser">Tib3rius</a></td><td></td></tr>
 </table>
 
 ---
@@ -369,7 +369,7 @@ Investigation directory — tools, feeds, and sources.
 
 ### Domains, IPs & Infrastructure
 
-*82 entries* · [back to directory](#directory)
+*83 entries* · [back to directory](#directory)
 
 | Resource | About |
 |---|---|
@@ -378,7 +378,6 @@ Investigation directory — tools, feeds, and sources.
 | [APNIC](https://apnic.net) | Asia-Pacific IP registry |
 | [Apnic WhoWas](https://www.apnic.net/static/whowas-ui/) | Historical Asia-Pacific domains |
 | [ARIN](https://arin.net) | North America IP registry |
-| [BGP](http://bgp.he.net/) | — |
 | [BGP Ranking](https://bgpranking.circl.lu/) | BGP Ranking: sum(IP * weight of the list) sum(IP announced by the ASN) |
 | [CarbonDate](https://carbondate.cs.odu.edu/) | Estimate when a domain was created |
 | [CentralOps](https://centralops.net) | Network lookup toolkit |
@@ -574,7 +573,7 @@ Investigation directory — tools, feeds, and sources.
 
 ### Maps & Geolocation
 
-*49 entries* · [back to directory](#directory)
+*50 entries* · [back to directory](#directory)
 
 | Resource | About |
 |---|---|
@@ -656,7 +655,7 @@ Investigation directory — tools, feeds, and sources.
 | [FlightWise](https://flightwise.com) | Flight tracking and planning service |
 | [JetPhotos](https://www.jetphotos.com/) | Aircraft spotter photos and database |
 | [lefranz/geneva-dictators](https://github.com/lefranz/geneva-dictators) | Track dictator aircraft in Geneva |
-| [LiveATC](https://liveatc.net/) | Listen to live air traffic control |
+| [LiveATC](https://liveatc.net/) | Listen to live air traffic control; global live streams of ATC communications |
 | [LocalizaTodo](https://www.localizatodo.com/html5/) | Real-time vessel and aircraft tracking |
 | [NATO/US Military Tracker](http://www.planeflighttracker.com/2014/04/united-states-military-aircraft-in.html) | Military aircraft tracker |
 | [OpenSky Aircraft DB](https://opensky-network.org/datasets/#metadata/) | Registered aircraft database (samples) |
@@ -753,7 +752,6 @@ Investigation directory — tools, feeds, and sources.
 | [FindClone](https://findclone.ru/) | Russian facial recognition search engine |
 | [Font Matcherator](https://www.fontsquirrel.com/matcherator) | The Font Matcherator will help you identify what the font is in any image. |
 | [FotoForensics](https://fotoforensics.com/) | FotoForensics provides budding researchers and professional investigators access to… |
-| [FotoForensics](http://fotoforensics.com/) | Error Level Analysis and image authenticity tools |
 | [Free Online OCR](https://www.newocr.com/) | Our free online OCR service allows you to quickly and easily convert scanned… |
 | [Google Video](https://www.google.com/videohp) | Google Video search engine. |
 | [i2OCR](https://www.i2ocr.com/) | i2OCR is a free online Optical Character Recognition (OCR) that extracts text from… |
@@ -816,7 +814,7 @@ Investigation directory — tools, feeds, and sources.
 
 ### Business & Company Intelligence
 
-*65 entries* · [back to directory](#directory)
+*66 entries* · [back to directory](#directory)
 
 | Resource | About |
 |---|---|
@@ -941,7 +939,7 @@ Investigation directory — tools, feeds, and sources.
 
 ### Malware, CTI & Feeds
 
-*55 entries* · [back to directory](#directory)
+*57 entries* · [back to directory](#directory)
 
 | Resource | About |
 |---|---|
@@ -1027,72 +1025,56 @@ Investigation directory — tools, feeds, and sources.
 
 ### Tor & Hidden Services
 
-*188 entries* · [back to directory](#directory)
+*139 entries* · [back to directory](#directory)
 
 <table>
 <tr><td width="33%">🧅 <a href="http://4opleow6la4cuulbrxcp2lmpl6x2lw2nxsujdybrknqu3tlfxpfsrwqd.onion/">5chat</a></td><td width="33%">🧅 <a href="http://y435nn4wtk4ots4bj3m7fr3ey4tvwjeqnw4o2csvbnt4ayilrwdo77yd.onion/">Abyss Chat</a></td><td width="33%">🧅 <a href="http://juhanurmihxlp77nkq76byazcldy2hlmovfu2epvl5ankdibsot4csyd.onion/">Ahmia</a></td></tr>
 <tr><td width="33%"><a href="https://ahmia.fi">Ahmia</a></td><td width="33%">🧅 <a href="http://re3zdgbn44teimj37764ilhqyp3rda767vikf2mbx7airke357oaxzyd.onion/">Anarchy Planet IRC</a></td><td width="33%">🧅 <a href="http://ircanon43qeqal4ob2ocuupbvbdyxll65mrbp3jz2zth7a4kcmyu3zqd.onion/">Annon</a></td></tr>
-<tr><td width="33%">🧅 <a href="http://4dx.anonblogd4pcarck2ff6qlseyawjljaatp6wjq6rqpet2wfuoom42kyd.onion">annon blogs</a></td><td width="33%">🧅 <a href="http://anonchatpro.onion/">Anon Chat Pro</a></td><td width="33%">🧅 <a href="http://d342pmblhjgqytmepkesn2uozrzxheqoouk7ooymcqpbd5xlhoqiyvid.onion/">Anonymous Forum</a></td></tr>
-<tr><td width="33%">🧅 <a href="http://xgyfo5irndymcpv2e5553zppcugsio65gh3xvvg6ukzh3gl5jeww6lid.onion/">Another Tor Forum</a></td><td width="33%">🧅 <a href="http://4kboq2bkchv3ilcpy2dk7il6le3opmdhcrhyfae7kbxfymt4fusm6iyd.onion/">Armaconda</a></td><td width="33%">🧅 <a href="http://babahwciuev5ivtwwfb574qmd3tl36yafqzccca4odvtgp3ves3yyyad.onion/">Baba Forum</a></td></tr>
-<tr><td width="33%">🧅 <a href="http://2bugxw3e257bhppkxk257v5y2fsyv42lgmwhotzbro2gfdkv4hmfstyd.onion/">BBW Paste</a></td><td width="33%">🧅 <a href="http://bfdfatvq6kl3rizdznqifuqrhzlkcy7lqwqedut4l6luqa32o63ugaqd.onion/">Bfd</a></td><td width="33%">🧅 <a href="http://bhf2b5nb3lb2kxpaoyqz7cuk2dkgej5n2refuffxzyhldwt4d7de4zqd.onion/blacklist/">BHF</a></td></tr>
-<tr><td width="33%">🧅 <a href="http://xmh57jrzrnw6insl.onion/">Bitcoin Forum</a></td><td width="33%">🧅 <a href="http://bcloudwenjxgcxjh6uheyt72a5isimzgg4kv5u74jb2s22y3hzpwh6id.onion/">Black Cloud</a></td><td width="33%">🧅 <a href="http://blkhatjxlrvc5aevqzz5t6kxldayog6jlx5h7glnu44euzongl4fh5ad.onion/">Black Hat Chat</a></td></tr>
-<tr><td width="33%">🧅 <a href="http://blinkxxvbfuk2ol7a4lybf3zk2gism6cqsm7d5khxctlgwz6g4e2azid.onion/blinks-forum/">Blinklist forum</a></td><td width="33%">🧅 <a href="http://bbzzzsvqcrqtki6umym6itiixfhni37ybtt7mkbjyxn2pgllzxf2qgyd.onion/">Breaking bad</a></td><td width="33%">🧅 <a href="http://gszionb5csgn24c2siowqzwj4bipigtvcs754hepe3ls3hf7qpcdxaqd.onion/forum">Cave Tor</a></td></tr>
-<tr><td width="33%">🧅 <a href="http://ccmce2q2bb6ksgzunzkqp4mhk7lsmrkk25aainfubvua5wbeksrzwlyd.onion/">ccmce</a></td><td width="33%">🧅 <a href="http://34vnln24rlakgbk6gpityvljieayyw7q4bhdbbgs6zp2v5nbh345zgad.onion/">CGI IRC</a></td><td width="33%">🧅 <a href="http://7hhrpnztjs6ja5e5ebfsnftzs4u3vu37yaymyre2p2jbgsybekizynyd.onion/">Chat App</a></td></tr>
-<tr><td width="33%">🧅 <a href="http://chatorcvcl25nskltysozugy36pplnrwpbgwovh6mbwwzy2bzgq2hkyd.onion/">ChaTor</a></td><td width="33%">🧅 <a href="http://checkisnagwdnhozpupqz7eue26cne5xx7ndvutuzt7xkn3xft76fcqd.onion/">Check it Onion</a></td><td width="33%">🧅 <a href="http://chipmixorflykuxu56uxy7gf5o6ggig7xru7dnihc4fm4cxqsc63e6id.onion/">ChipMIxer</a></td></tr>
-<tr><td width="33%">🧅 <a href="http://dweben565bzegcmbwcsoxpclrtk5xyvjgofcc5rt3pdivtboop7eeyqd.onion/">Connect Core Community</a></td><td width="33%">🧅 <a href="http://qvt3o2ipzxx3gtoyafd3ptqwsxjs52enlwlxuryn2xjkm7hnp5icd6yd.onion/">CoyiM</a></td><td width="33%">🧅 <a href="http://kfgw55ndxkdnxu42cntbm3fd7tthrxgruq4bewaxhc7iytysetmreuyd.onion/irc/">CozyNet IRC</a></td></tr>
-<tr><td width="33%">🧅 <a href="http://crdprondzi3hijq5xaen67qcwotoc6e43hqvrauxgke3t766pjdoe5ad.onion/">CrdPro</a></td><td width="33%">🧅 <a href="http://cryptbbtg65gibadeeo2awe3j7s6evg7eklserehqr4w4e2bis5tebid.onion/">CryptBB</a></td><td width="33%">🧅 <a href="http://cryptochat.onion/">Crypto Chat</a></td></tr>
-<tr><td width="33%">🧅 <a href="http://cryptochatpro.onion/">Crypto Chat Pro</a></td><td width="33%">🧅 <a href="http://cryptoforum.onion/">Crypto Forum</a></td><td width="33%">🧅 <a href="http://cryptoforumpro.onion/">Crypto Forum Pro</a></td></tr>
-<tr><td width="33%">🧅 <a href="http://cryptolibrary.onion/">Crypto Library</a></td><td width="33%">🧅 <a href="http://cryptomarketforum.onion/">Crypto Market Forum</a></td><td width="33%">🧅 <a href="http://daemoncshst6yxoxpcxduen5boqui4f2l6fqq4jpgwgoqllfrirclsad.onion/">Daemon Forum</a></td></tr>
-<tr><td width="33%">🧅 <a href="http://darkchatforum.onion/">Dark Chat Forum</a></td><td width="33%">🧅 <a href="http://darkchatnetwork.onion/">Dark Chat Network</a></td><td width="33%">🧅 <a href="http://dkforestseeaaq2dqz2uflmlsybvnq2irzn4ygyvu53oazyorednviid.onion/login">Dark Forest</a></td></tr>
-<tr><td width="33%">🧅 <a href="http://darkforumnetwork.onion/">Dark Forum Network</a></td><td width="33%">🧅 <a href="http://darklibrary.onion/">Dark Library</a></td><td width="33%">🧅 <a href="http://darklibrarypro.onion/">Dark Library Pro</a></td></tr>
-<tr><td width="33%">🧅 <a href="http://dna777ngmaocp5mfe3npanjpzmoqkwoj26gpyghphcqkcvsim4fz5nqd.onion/">Dark Net Army</a></td><td width="33%">🧅 <a href="http://xyc3fv7mmqhl2ajynjht6hqltea3lndfbv4qas2vblwltfp3cr2yq5ad.onion/">Dark Notes</a></td><td width="33%">🧅 <a href="http://darktechforum.onion/">Dark Tech</a></td></tr>
-<tr><td width="33%">🧅 <a href="http://darktechforum2.onion/">Dark Tech Forum</a></td><td width="33%">🧅 <a href="http://darkwebnews.onion/">Dark Web News</a></td><td width="33%">🧅 <a href="http://darkfailenbsdla5mal2mxn2uz66od5vtzd5qozslagrfzachha3f3id.onion/">Dark.fail</a></td></tr>
-<tr><td width="33%"><a href="https://deepweb.net/">Darkeb net</a></td><td width="33%">🧅 <a href="http://dnforum.onion/">DarkNet Forum</a></td><td width="33%">🧅 <a href="http://danexio627wiswvlpt6ejyhpxl5gla5nt2tgvgm2apj2ofrgm44vbeyd.onion/">Darknetexplorer</a></td></tr>
-<tr><td width="33%">🧅 <a href="http://forums56xf3ix34sooaio4x5n275h4i7ktliy4yphhxohuemjpqovrad.onion/">Darkweb Forums</a></td><td width="33%">🧅 <a href="http://darkobds5j7xpsncsexzwhzaotyc4sshuiby3wtxslq5jy2mhrulnzad.onion/darkzone-forum">Darkzone Forum</a></td><td width="33%">🧅 <a href="http://deepa2kol4ur4wkzpmjf5rf7lvsflzisslnrnr2n7goaebav4j6w7zyd.onion/index.php">Deep Answers</a></td></tr>
-<tr><td width="33%">🧅 <a href="http://b7ehf7dabxevdsm5szkn2jecnliwzoxlsn4lijxqxikrlykbbsfrqfad.onion/">Deep Web Q&amp;A</a></td><td width="33%">🧅 <a href="https://ezdhgsy2aw7zg54z6dqsutrduhl22moami5zv2zt6urr6vub7gs6wfad.onion/">DEF CON</a></td><td width="33%">🧅 <a href="http://dreadytofatroptsdj6io7l3xptbet6onoyno2yv7jicoxknyazubrad.onion/">Dread</a></td></tr>
-<tr><td width="33%">🧅 <a href="http://5ibgsxi7vrwspvmidk5vpsm6y3m63frid23wyfco32lhkl2agksnp5id.onion">DreadNOT</a></td><td width="33%">🧅 <a href="https://duckduckgogg42xjoc72x3sjasowoarfbgcmvfimaftt6twagswzczad.onion/">DuckDuckGo</a></td><td width="33%">🧅 <a href="http://dumpliwooanovdufzfscehjwrph76lic6oczvz2iv6yvtdscisss3uid.onion/paste">Dump.li</a></td></tr>
-<tr><td width="33%"><a href="https://qchat.rizon.net">End Chan</a></td><td width="33%">🧅 <a href="http://enxx3byspwsdo446jujc52ucy2pf5urdbhqw3kbsfhlfjwmbpj5smdad.onion/">EndChan</a></td><td width="33%">🧅 <a href="http://forumnvzjnm3mzaaxx7zwqpnl3segobsikhgurcec26mptyw4z4ub7qd.onion/portal.php">Eternal Forum</a></td></tr>
-<tr><td width="33%">🧅 <a href="http://2fd6cemt4gmccflhm6imvdfvli3nf7zn6rfrwpsy7uhxrgbypvwf5fad.onion/">EXCAVATOR</a></td><td width="33%">🧅 <a href="http://excoinsgzoh2kjknn5s52p6rhomh7ikhsb646gpj74f66m6pvnxrrgqd.onion/">Exchange crypto</a></td><td width="33%">🧅 <a href="https://www.facebookwkhpilnemxj7asaniu7vnjjbiltxjqhye3mhbshg7kx5tfyd.onion/r.php">Facebook</a></td></tr>
-<tr><td width="33%">🧅 <a href="http://findtoowrvvx37stwfnd5vdk6lvdrzj27veki2zilr6565gbcx5fk2yd.onion/search?page=2">Find Tor Links</a></td><td width="33%">🧅 <a href="http://fyonionsqkae65mfxsgvp3fu4q2aegdrz3dh5ocjlbjrfybpqywgshad.onion/">Find Your Onion</a></td><td width="33%">🧅 <a href="http://b3aelitqz4izuqd7gqhol6s5jdi7bh3vrvws2sifypdgucfzbiizhrad.onion/">Foxdick farms</a></td></tr>
-<tr><td width="33%">🧅 <a href="http://freedomfogg2jf54gneu5oyuswh66gjvgxqbiyo5i35jjcxqww2mkfad.onion/">Freedom Forum</a></td><td width="33%">🧅 <a href="http://galaxyforumonion.onion/">Galaxy Forum</a></td><td width="33%">🧅 <a href="http://zb2jtkhnbvhkya3d46twv3g7lkobi4s62tjffqmafjibixk6pmq75did.onion/gdark/search.php">GDARK</a></td></tr>
-<tr><td width="33%">🧅 <a href="https://gekkkoptvmgasa4zvt6a5r55ltncfvyitv4ylxebmzjgoilegifiyjyd.onion/">Gekko</a></td><td width="33%"><a href="https://start.me/p/EL84Km/cse-utopia">Google CSE Utopia</a></td><td width="33%">🧅 <a href="http://ggonijhjnpgo5z7xaudbor2ivpycaq3kecrjggav4svftbycu3fkawyd.onion/">Google Onion Mirror</a></td></tr>
-<tr><td width="33%">🧅 <a href="http://yw7nc56v4nsudvwewhmhhwltxpncedfuc43qbubj4nmwhdhwtiu4o6yd.onion/">Hack Liberty</a></td><td width="33%">🧅 <a href="http://ky6urnzorg43zp5sw2gb46csndhpzn6ttpectmeooalwn2zc5w44rbqd.onion/index.php">Hack Tools Dark</a></td><td width="33%">🧅 <a href="http://z2hx4persafjkxw3u23dly24tzzynvkzrp5r3zbh6jrjvd7c7qjsgvyd.onion/">HackLiberty Pastebin</a></td></tr>
-<tr><td width="33%">🧅 <a href="http://haystak5njsmn2hqkewecpaxetahtwhsbsa64jom2k22z5afxhnpxfid.onion/">Haystak</a></td><td width="33%">🧅 <a href="http://hell2ker5i3xsy6szrl2pulaqo3jhcz6pt7ffdxtuqjqiycvmlkcddqd.onion/">Hell Forum</a></td><td width="33%">🧅 <a href="http://hellhoh5o35sylxrpfu45p5r74n2lzvirnvszmziuvn7bcejlynaqxyd.onion/">Hell Of Hackers</a></td></tr>
-<tr><td width="33%">🧅 <a href="http://lp2fkbyfmiefvscyawqvssyh7rnwfjsifdhebp5me5xizte3s47yusqd.onion/">Hidden Answers 1</a></td><td width="33%">🧅 <a href="http://hiddenchatnetwork.onion/">Hidden Chat Network</a></td><td width="33%">🧅 <a href="http://hiddenforumxyz.onion/">Hidden Forum</a></td></tr>
-<tr><td width="33%">🧅 <a href="http://hiddenforumnetwork.onion/">Hidden Forum Network</a></td><td width="33%">🧅 <a href="http://hiddenforumpro.onion/">Hidden Forum Pro</a></td><td width="33%">🧅 <a href="http://hiddenforumpro2.onion/">Hidden Forum Pro 2</a></td></tr>
-<tr><td width="33%">🧅 <a href="http://hiddenforumxyz2.onion/">Hidden Forum XYZ</a></td><td width="33%">🧅 <a href="http://hiddenlibrary.onion/">Hidden Library</a></td><td width="33%">🧅 <a href="http://acetonemadzhxzi2e5tomavam6xpucdfwn2g35vrsz6izgaxv5bmuhad.onion/mumble">Hidden Murmur</a></td></tr>
-<tr><td width="33%">🧅 <a href="http://hiddennews.onion/">Hidden News</a></td><td width="33%">🧅 <a href="http://hiddentechforum.onion/">Hidden Tech</a></td><td width="33%">🧅 <a href="http://hiddenvpn.onion/">Hidden VPN</a></td></tr>
-<tr><td width="33%">🧅 <a href="http://hiddenvpnnetwork.onion/">Hidden VPN Network</a></td><td width="33%">🧅 <a href="http://hiddenvpnpro.onion/">Hidden VPN Pro</a></td><td width="33%"><a href="https://iaca-darkweb-tools.com">IACA Dark Web Tools</a></td></tr>
-<tr><td width="33%"><a href="https://intelx.io">IntelligenceX</a></td><td width="33%">🧅 <a href="http://justdirs5iebdkegiwbp3k6vwgwyr5mce7pztld23hlluy22ox4r3iad.onion/">Just Onion</a></td><td width="33%">🧅 <a href="http://kanechatzrsipnvtptt2nf4vydnhjmuyaa5izrwlzinxi2dynm7fjyqd.onion/links.html">Kane Chat</a></td></tr>
-<tr><td width="33%">🧅 <a href="http://keybase5wmilwokqirssclfnsqrjdsi7jdir5wy7y7iu3tanwmtp6oid.onion/">KeyBase</a></td><td width="33%">🧅 <a href="http://mlyusr6htlxsyc7t2f4z53wdxh3win7q3qpxcrbam6jf3dmua7tnzuyd.onion/captcha">Kilos</a></td><td width="33%">🧅 <a href="http://teqs2rnm3vddpuvxgrbbsgv4flcww6cpcu3ssnuhow3zlxuezktwrwyd.onion/">Kiwi Forum</a></td></tr>
-<tr><td width="33%">🧅 <a href="http://klktvbm66ijfy5j7oflsidtcf3gbhrmbaaqfufxggflfb57rv5yakxqd.onion/tags/">klktvbm66ijfy5j7oflsidtcf3gbhrmbaaqfufxggflfb57rv5yakxqd.onion / tags</a></td><td width="33%">🧅 <a href="http://lambdaplusjs35padjaiz4jw2fugdoeutse262phqr72uf634s2wdbqd.onion/All/#postform">Lambda plus</a></td><td width="33%">🧅 <a href="http://leftychans5gstl4zee2ecopkv6qvzsrbikwxnejpylwcho2yvh4owad.onion/">Leftychan</a></td></tr>
-<tr><td width="33%">🧅 <a href="http://lgdchatdnioj4sgzb3qcqtv7wsk26s5qzgt3mdk57cp3txwuehkcpkid.onion/j.php">LGC CHAT</a></td><td width="33%">🧅 <a href="http://libonion.onion/">LibOnion</a></td><td width="33%">🧅 <a href="http://ecue64ybzvn6vjzl37kcsnwt4ycmbsyf74nbttyg7rkc3t3qwnj7mcyd.onion/">libreddit</a></td></tr>
+<tr><td width="33%">🧅 <a href="http://4dx.anonblogd4pcarck2ff6qlseyawjljaatp6wjq6rqpet2wfuoom42kyd.onion">annon blogs</a></td><td width="33%">🧅 <a href="http://d342pmblhjgqytmepkesn2uozrzxheqoouk7ooymcqpbd5xlhoqiyvid.onion/">Anonymous Forum</a></td><td width="33%">🧅 <a href="http://xgyfo5irndymcpv2e5553zppcugsio65gh3xvvg6ukzh3gl5jeww6lid.onion/">Another Tor Forum</a></td></tr>
+<tr><td width="33%">🧅 <a href="http://4kboq2bkchv3ilcpy2dk7il6le3opmdhcrhyfae7kbxfymt4fusm6iyd.onion/">Armaconda</a></td><td width="33%">🧅 <a href="http://babahwciuev5ivtwwfb574qmd3tl36yafqzccca4odvtgp3ves3yyyad.onion/">Baba Forum</a></td><td width="33%">🧅 <a href="http://2bugxw3e257bhppkxk257v5y2fsyv42lgmwhotzbro2gfdkv4hmfstyd.onion/">BBW Paste</a></td></tr>
+<tr><td width="33%">🧅 <a href="http://bfdfatvq6kl3rizdznqifuqrhzlkcy7lqwqedut4l6luqa32o63ugaqd.onion/">Bfd</a></td><td width="33%">🧅 <a href="http://bhf2b5nb3lb2kxpaoyqz7cuk2dkgej5n2refuffxzyhldwt4d7de4zqd.onion/blacklist/">BHF</a></td><td width="33%">🧅 <a href="http://bcloudwenjxgcxjh6uheyt72a5isimzgg4kv5u74jb2s22y3hzpwh6id.onion/">Black Cloud</a></td></tr>
+<tr><td width="33%">🧅 <a href="http://blkhatjxlrvc5aevqzz5t6kxldayog6jlx5h7glnu44euzongl4fh5ad.onion/">Black Hat Chat</a></td><td width="33%">🧅 <a href="http://blinkxxvbfuk2ol7a4lybf3zk2gism6cqsm7d5khxctlgwz6g4e2azid.onion/blinks-forum/">Blinklist forum</a></td><td width="33%">🧅 <a href="http://bbzzzsvqcrqtki6umym6itiixfhni37ybtt7mkbjyxn2pgllzxf2qgyd.onion/">Breaking bad</a></td></tr>
+<tr><td width="33%">🧅 <a href="http://gszionb5csgn24c2siowqzwj4bipigtvcs754hepe3ls3hf7qpcdxaqd.onion/forum">Cave Tor</a></td><td width="33%">🧅 <a href="http://ccmce2q2bb6ksgzunzkqp4mhk7lsmrkk25aainfubvua5wbeksrzwlyd.onion/">ccmce</a></td><td width="33%">🧅 <a href="http://34vnln24rlakgbk6gpityvljieayyw7q4bhdbbgs6zp2v5nbh345zgad.onion/">CGI IRC</a></td></tr>
+<tr><td width="33%">🧅 <a href="http://7hhrpnztjs6ja5e5ebfsnftzs4u3vu37yaymyre2p2jbgsybekizynyd.onion/">Chat App</a></td><td width="33%">🧅 <a href="http://chatorcvcl25nskltysozugy36pplnrwpbgwovh6mbwwzy2bzgq2hkyd.onion/">ChaTor</a></td><td width="33%">🧅 <a href="http://checkisnagwdnhozpupqz7eue26cne5xx7ndvutuzt7xkn3xft76fcqd.onion/">Check it Onion</a></td></tr>
+<tr><td width="33%">🧅 <a href="http://chipmixorflykuxu56uxy7gf5o6ggig7xru7dnihc4fm4cxqsc63e6id.onion/">ChipMIxer</a></td><td width="33%">🧅 <a href="http://dweben565bzegcmbwcsoxpclrtk5xyvjgofcc5rt3pdivtboop7eeyqd.onion/">Connect Core Community</a></td><td width="33%">🧅 <a href="https://6osydz3blmetctlzkdiiaxlcccs7wfy2zkvzyxlstdkkgj2pjqkjqgad.onion">Coolsite</a></td></tr>
+<tr><td width="33%">🧅 <a href="http://qvt3o2ipzxx3gtoyafd3ptqwsxjs52enlwlxuryn2xjkm7hnp5icd6yd.onion/">CoyiM</a></td><td width="33%">🧅 <a href="http://kfgw55ndxkdnxu42cntbm3fd7tthrxgruq4bewaxhc7iytysetmreuyd.onion/irc/">CozyNet IRC</a></td><td width="33%">🧅 <a href="http://crdprondzi3hijq5xaen67qcwotoc6e43hqvrauxgke3t766pjdoe5ad.onion/">CrdPro</a></td></tr>
+<tr><td width="33%">🧅 <a href="http://cryptbbtg65gibadeeo2awe3j7s6evg7eklserehqr4w4e2bis5tebid.onion/">CryptBB</a></td><td width="33%">🧅 <a href="http://daemoncshst6yxoxpcxduen5boqui4f2l6fqq4jpgwgoqllfrirclsad.onion/">Daemon Forum</a></td><td width="33%">🧅 <a href="http://dkforestseeaaq2dqz2uflmlsybvnq2irzn4ygyvu53oazyorednviid.onion/login">Dark Forest</a></td></tr>
+<tr><td width="33%">🧅 <a href="http://dna777ngmaocp5mfe3npanjpzmoqkwoj26gpyghphcqkcvsim4fz5nqd.onion/">Dark Net Army</a></td><td width="33%">🧅 <a href="http://xyc3fv7mmqhl2ajynjht6hqltea3lndfbv4qas2vblwltfp3cr2yq5ad.onion/">Dark Notes</a></td><td width="33%">🧅 <a href="http://darkfailenbsdla5mal2mxn2uz66od5vtzd5qozslagrfzachha3f3id.onion/">Dark.fail</a></td></tr>
+<tr><td width="33%"><a href="https://deepweb.net/">Darkeb net</a></td><td width="33%">🧅 <a href="http://danexio627wiswvlpt6ejyhpxl5gla5nt2tgvgm2apj2ofrgm44vbeyd.onion/">Darknetexplorer</a></td><td width="33%">🧅 <a href="http://forums56xf3ix34sooaio4x5n275h4i7ktliy4yphhxohuemjpqovrad.onion/">Darkweb Forums</a></td></tr>
+<tr><td width="33%">🧅 <a href="http://darkobds5j7xpsncsexzwhzaotyc4sshuiby3wtxslq5jy2mhrulnzad.onion/darkzone-forum">Darkzone Forum</a></td><td width="33%">🧅 <a href="http://deepa2kol4ur4wkzpmjf5rf7lvsflzisslnrnr2n7goaebav4j6w7zyd.onion/index.php">Deep Answers</a></td><td width="33%">🧅 <a href="http://b7ehf7dabxevdsm5szkn2jecnliwzoxlsn4lijxqxikrlykbbsfrqfad.onion/">Deep Web Q&amp;A</a></td></tr>
+<tr><td width="33%">🧅 <a href="https://ezdhgsy2aw7zg54z6dqsutrduhl22moami5zv2zt6urr6vub7gs6wfad.onion/">DEF CON</a></td><td width="33%">🧅 <a href="http://dreadytofatroptsdj6io7l3xptbet6onoyno2yv7jicoxknyazubrad.onion/">Dread</a></td><td width="33%">🧅 <a href="http://5ibgsxi7vrwspvmidk5vpsm6y3m63frid23wyfco32lhkl2agksnp5id.onion">DreadNOT</a></td></tr>
+<tr><td width="33%">🧅 <a href="https://duckduckgogg42xjoc72x3sjasowoarfbgcmvfimaftt6twagswzczad.onion/">DuckDuckGo</a></td><td width="33%">🧅 <a href="http://dumpliwooanovdufzfscehjwrph76lic6oczvz2iv6yvtdscisss3uid.onion/paste">Dump.li</a></td><td width="33%"><a href="https://qchat.rizon.net">End Chan</a></td></tr>
+<tr><td width="33%">🧅 <a href="http://enxx3byspwsdo446jujc52ucy2pf5urdbhqw3kbsfhlfjwmbpj5smdad.onion/">EndChan</a></td><td width="33%">🧅 <a href="http://forumnvzjnm3mzaaxx7zwqpnl3segobsikhgurcec26mptyw4z4ub7qd.onion/portal.php">Eternal Forum</a></td><td width="33%">🧅 <a href="http://2fd6cemt4gmccflhm6imvdfvli3nf7zn6rfrwpsy7uhxrgbypvwf5fad.onion/">EXCAVATOR</a></td></tr>
+<tr><td width="33%">🧅 <a href="http://excoinsgzoh2kjknn5s52p6rhomh7ikhsb646gpj74f66m6pvnxrrgqd.onion/">Exchange crypto</a></td><td width="33%">🧅 <a href="https://www.facebookwkhpilnemxj7asaniu7vnjjbiltxjqhye3mhbshg7kx5tfyd.onion/r.php">Facebook</a></td><td width="33%">🧅 <a href="http://findtoowrvvx37stwfnd5vdk6lvdrzj27veki2zilr6565gbcx5fk2yd.onion/search?page=2">Find Tor Links</a></td></tr>
+<tr><td width="33%">🧅 <a href="http://fyonionsqkae65mfxsgvp3fu4q2aegdrz3dh5ocjlbjrfybpqywgshad.onion/">Find Your Onion</a></td><td width="33%">🧅 <a href="http://b3aelitqz4izuqd7gqhol6s5jdi7bh3vrvws2sifypdgucfzbiizhrad.onion/">Foxdick farms</a></td><td width="33%">🧅 <a href="http://freedomfogg2jf54gneu5oyuswh66gjvgxqbiyo5i35jjcxqww2mkfad.onion/">Freedom Forum</a></td></tr>
+<tr><td width="33%">🧅 <a href="http://zb2jtkhnbvhkya3d46twv3g7lkobi4s62tjffqmafjibixk6pmq75did.onion/gdark/search.php">GDARK</a></td><td width="33%">🧅 <a href="https://gekkkoptvmgasa4zvt6a5r55ltncfvyitv4ylxebmzjgoilegifiyjyd.onion/">Gekko</a></td><td width="33%"><a href="https://start.me/p/EL84Km/cse-utopia">Google CSE Utopia</a></td></tr>
+<tr><td width="33%">🧅 <a href="http://ggonijhjnpgo5z7xaudbor2ivpycaq3kecrjggav4svftbycu3fkawyd.onion/">Google Onion Mirror</a></td><td width="33%">🧅 <a href="http://yw7nc56v4nsudvwewhmhhwltxpncedfuc43qbubj4nmwhdhwtiu4o6yd.onion/">Hack Liberty</a></td><td width="33%">🧅 <a href="http://ky6urnzorg43zp5sw2gb46csndhpzn6ttpectmeooalwn2zc5w44rbqd.onion/index.php">Hack Tools Dark</a></td></tr>
+<tr><td width="33%">🧅 <a href="http://z2hx4persafjkxw3u23dly24tzzynvkzrp5r3zbh6jrjvd7c7qjsgvyd.onion/">HackLiberty Pastebin</a></td><td width="33%">🧅 <a href="http://haystak5njsmn2hqkewecpaxetahtwhsbsa64jom2k22z5afxhnpxfid.onion/">Haystak</a></td><td width="33%">🧅 <a href="http://hell2ker5i3xsy6szrl2pulaqo3jhcz6pt7ffdxtuqjqiycvmlkcddqd.onion/">Hell Forum</a></td></tr>
+<tr><td width="33%">🧅 <a href="http://hellhoh5o35sylxrpfu45p5r74n2lzvirnvszmziuvn7bcejlynaqxyd.onion/">Hell Of Hackers</a></td><td width="33%">🧅 <a href="http://lp2fkbyfmiefvscyawqvssyh7rnwfjsifdhebp5me5xizte3s47yusqd.onion/">Hidden Answers 1</a></td><td width="33%">🧅 <a href="http://acetonemadzhxzi2e5tomavam6xpucdfwn2g35vrsz6izgaxv5bmuhad.onion/mumble">Hidden Murmur</a></td></tr>
+<tr><td width="33%"><a href="https://iaca-darkweb-tools.com">IACA Dark Web Tools</a></td><td width="33%"><a href="https://intelx.io">IntelligenceX</a></td><td width="33%">🧅 <a href="http://justdirs5iebdkegiwbp3k6vwgwyr5mce7pztld23hlluy22ox4r3iad.onion/">Just Onion</a></td></tr>
+<tr><td width="33%">🧅 <a href="http://kanechatzrsipnvtptt2nf4vydnhjmuyaa5izrwlzinxi2dynm7fjyqd.onion/links.html">Kane Chat</a></td><td width="33%">🧅 <a href="http://keybase5wmilwokqirssclfnsqrjdsi7jdir5wy7y7iu3tanwmtp6oid.onion/">KeyBase</a></td><td width="33%">🧅 <a href="http://mlyusr6htlxsyc7t2f4z53wdxh3win7q3qpxcrbam6jf3dmua7tnzuyd.onion/captcha">Kilos</a></td></tr>
+<tr><td width="33%">🧅 <a href="http://teqs2rnm3vddpuvxgrbbsgv4flcww6cpcu3ssnuhow3zlxuezktwrwyd.onion/">Kiwi Forum</a></td><td width="33%">🧅 <a href="http://klktvbm66ijfy5j7oflsidtcf3gbhrmbaaqfufxggflfb57rv5yakxqd.onion/tags/">klktvbm66ijfy5j7oflsidtcf3gbhrmbaaqfufxggflfb57rv5yakxqd.onion / tags</a></td><td width="33%">🧅 <a href="http://lambdaplusjs35padjaiz4jw2fugdoeutse262phqr72uf634s2wdbqd.onion/All/#postform">Lambda plus</a></td></tr>
+<tr><td width="33%">🧅 <a href="http://leftychans5gstl4zee2ecopkv6qvzsrbikwxnejpylwcho2yvh4owad.onion/">Leftychan</a></td><td width="33%">🧅 <a href="http://lgdchatdnioj4sgzb3qcqtv7wsk26s5qzgt3mdk57cp3txwuehkcpkid.onion/j.php">LGC CHAT</a></td><td width="33%">🧅 <a href="http://ecue64ybzvn6vjzl37kcsnwt4ycmbsyf74nbttyg7rkc3t3qwnj7mcyd.onion/">libreddit</a></td></tr>
 <tr><td width="33%">🧅 <a href="http://le24h23xgvgosmihojf2clfwgtmczq2t6s3cf556uq7mj3orh3n6glyd.onion/signin">M</a></td><td width="33%">🧅 <a href="http://x7v734m3sjgg5hfr7c2rkxfjtzh6rnwza5w4aesdvab7hdokjri3sayd.onion/">Make Bitcoin</a></td><td width="33%">🧅 <a href="http://mandermybrewn3sll4kptj2ubeyuiujz6felbaanzj3ympcrlykfs2id.onion/post/20126610">Mander.xyz</a></td></tr>
-<tr><td width="33%">🧅 <a href="http://marketlibrary.onion/">Market Library</a></td><td width="33%">🧅 <a href="http://uwovoq3luqdzqkuy5ynjl3lxh2gqbib2ceb77kcbr47ww4oyqyiahuid.onion/">Mazfaka</a></td><td width="33%">🧅 <a href="http://darket6viz5wh7j3chy7ha6g3yts5nfvwrw32tx3gt4u5d4vu36c27ad.onion/">Mercury</a></td></tr>
-<tr><td width="33%">🧅 <a href="http://darket6viz5wh7j3chy7ha6g3yts5nfvwrw32tx3gt4u5d4vu36c27ad.onion/join">Mercury Forum</a></td><td width="33%">🧅 <a href="http://pastebin2ehip2krvuz7zd5mli4t6zti3vbt4yiaxn3vqq3bxx65aqqd.onion/">Micro Bin</a></td><td width="33%">🧅 <a href="http://o4fx3eq2vzvrzjxcjxe7a3sxrqmp4rinpqev444n2zvllb6vwo54qpyd.onion/">My Darkweb Forum</a></td></tr>
-<tr><td width="33%">🧅 <a href="http://74b3as5fsvxirkrzxbzukugry5la56ilhsqa4yzwhw7bevcydc22tlid.onion/">NULL Message</a></td><td width="33%">🧅 <a href="http://nzdnmfcf2z5pd3vwfyfy3jhwoubv6qnumdglspqhurqnuvr52khatdad.onion/misc.php?action=rules">NZ darknet forum</a></td><td width="33%"><a href="https://data.occrp.org">OCCRP Aleph</a></td></tr>
-<tr><td width="33%"><a href="https://onion.live/">Onion</a></td><td width="33%">🧅 <a href="http://onionbooks.onion/">Onion Books</a></td><td width="33%">🧅 <a href="http://onionforumpro.onion/">Onion Forum Pro</a></td></tr>
-<tr><td width="33%">🧅 <a href="http://onnii6niq53gv3rvjpi7z5axkasurk2x5w5lwliep4qyeb2azagxn4qd.onion/">Onion forums</a></td><td width="33%">🧅 <a href="http://onionlibrary.onion/">Onion Library</a></td><td width="33%">🧅 <a href="http://onionnews.onion/">Onion News</a></td></tr>
-<tr><td width="33%">🧅 <a href="http://onionvpnpro.onion/">Onion VPN Pro</a></td><td width="33%">🧅 <a href="http://dwebkjkovsjobzrb45dz6prnlifnapiyp2dba33vcmcsaikr2re4d5qd.onion/">Onionland hosting</a></td><td width="33%">🧅 <a href="http://3bbad7fauom4d6sgppalyqddsqbf5u5p56b5k5uk2zxsy3d6ey2jobad.onion/">OnionLand Search</a></td></tr>
+<tr><td width="33%">🧅 <a href="http://uwovoq3luqdzqkuy5ynjl3lxh2gqbib2ceb77kcbr47ww4oyqyiahuid.onion/">Mazfaka</a></td><td width="33%">🧅 <a href="http://darket6viz5wh7j3chy7ha6g3yts5nfvwrw32tx3gt4u5d4vu36c27ad.onion/">Mercury</a></td><td width="33%">🧅 <a href="http://darket6viz5wh7j3chy7ha6g3yts5nfvwrw32tx3gt4u5d4vu36c27ad.onion/join">Mercury Forum</a></td></tr>
+<tr><td width="33%">🧅 <a href="http://pastebin2ehip2krvuz7zd5mli4t6zti3vbt4yiaxn3vqq3bxx65aqqd.onion/">Micro Bin</a></td><td width="33%">🧅 <a href="http://o4fx3eq2vzvrzjxcjxe7a3sxrqmp4rinpqev444n2zvllb6vwo54qpyd.onion/">My Darkweb Forum</a></td><td width="33%">🧅 <a href="http://74b3as5fsvxirkrzxbzukugry5la56ilhsqa4yzwhw7bevcydc22tlid.onion/">NULL Message</a></td></tr>
+<tr><td width="33%">🧅 <a href="http://nzdnmfcf2z5pd3vwfyfy3jhwoubv6qnumdglspqhurqnuvr52khatdad.onion/misc.php?action=rules">NZ darknet forum</a></td><td width="33%"><a href="https://data.occrp.org">OCCRP Aleph</a></td><td width="33%"><a href="https://onion.live/">Onion</a></td></tr>
+<tr><td width="33%">🧅 <a href="http://onnii6niq53gv3rvjpi7z5axkasurk2x5w5lwliep4qyeb2azagxn4qd.onion/">Onion forums</a></td><td width="33%">🧅 <a href="http://dwebkjkovsjobzrb45dz6prnlifnapiyp2dba33vcmcsaikr2re4d5qd.onion/">Onionland hosting</a></td><td width="33%">🧅 <a href="http://3bbad7fauom4d6sgppalyqddsqbf5u5p56b5k5uk2zxsy3d6ey2jobad.onion/">OnionLand Search</a></td></tr>
 <tr><td width="33%">🧅 <a href="http://s4k4ceiapwwgcm3mkb6e4diqecpo7kvdnfr5gg7sph7jjppqkvwwqtyd.onion/">OnionLinks</a></td><td width="33%">🧅 <a href="http://trebzwp2nyrsq6urxkeif7iz5vpf3ppnlzvy6xdxwomgebx2vpczzsqd.onion/">Pasta</a></td><td width="33%">🧅 <a href="http://pastefr336dhjvu6reda4mjngxd3ikzt7nfvsecee7lftcfdcygvzqad.onion/">Paste Frog</a></td></tr>
 <tr><td width="33%">🧅 <a href="http://pasteboxx44wtzbm3ldjkcncls6uggi7mipmdwef5zza6wjqrqrtxdid.onion/">Pastebox</a></td><td width="33%">🧅 <a href="http://paste.sqtwtf2gx2up4nu32cx3qthvgvn3s22vh33h4arrty5kolsiir4k5hqd.onion/">Pasthis</a></td><td width="33%">🧅 <a href="http://phobosxilamwcg75xt22id7aywkzol6q6rfl2flipcqoc4e4ahima5id.onion/">Phobos</a></td></tr>
 <tr><td width="33%">🧅 <a href="http://pitchprash4aqilfr7sbmuwve3pnkpylqwxjbj2q5o4szcfeea6d27yd.onion">Pitch</a></td><td width="33%">🧅 <a href="http://gwgw2jbwrx6nu66gn43hjmwehueputs3aj7wycsgpw4funscqjz42jad.onion/forum/">Pitt3rPatt3r</a></td><td width="33%">🧅 <a href="http://intrcxv4fa72e5ovler5dpfwsiyuo34tkcwfy5snzstxkhec75okowqd.onion/pb/">Private Bin</a></td></tr>
 <tr><td width="33%">🧅 <a href="http://iqosv7ozbt23jfbv22annsw6bqsvcjncmpmqtbfjy6d5s4e66qku3sad.onion/">Private Key Shop</a></td><td width="33%">🧅 <a href="http://5ubt5q7iirvcgrdeykiul77lvu5gnw3fsdhrh2jhrdn2kq35l4qoetyd.onion/">PrivX.Li</a></td><td width="33%">🧅 <a href="http://sinatrammxfao6itbhj7e4r5f67brrwk6bbidkeukewrafrg36myytad.onion/pst.moe">pst.moe</a></td></tr>
 <tr><td width="33%">🧅 <a href="http://ruc4i7xn5qu5uc7fu2sc34r6xl55xhgvxbcs56t4ayvbqo2fmp4pehqd.onion/">Query</a></td><td width="33%">🧅 <a href="http://34vnln24rlakgbk6gpityvljieayyw7q4bhdbbgs6zp2v5nbh345zgad.onion/webirc/irc">Rabit Hole</a></td><td width="33%">🧅 <a href="http://rampjcdlqvgkoz5oywutpo6ggl7g6tvddysustfl6qzhr5osr24xxqqd.onion/">RAMP</a></td></tr>
 <tr><td width="33%">🧅 <a href="https://www.reddittorjg6rue252oqsxryoxengawnmo46qy4kyii5wtqnwfj4ooad.onion/">Reddit</a></td><td width="33%">🧅 <a href="http://2pyimbpxocupne6nbekma4dygkobl36sblei6ttknbm4kfh3r7jlpzyd.onion/">Riseup Fileshare</a></td><td width="33%">🧅 <a href="http://7sbw6jufrirhyltzkslhcmkik4z7yrsmbpnptyritvz5nhbk35hncsqd.onion">Riseup.net</a></td></tr>
-<tr><td width="33%">🧅 <a href="http://gardeni2xtbqdpn3mndvod5rzewor2rlo2g5iuyniqwd7vbyt7cwcrqd.onion/index.php?PHPSESSID=lvl2upr59sh4kon9no4ui24g0j&amp;">Secret Garden</a></td><td width="33%">🧅 <a href="http://securechat.onion/">Secure Chat</a></td><td width="33%">🧅 <a href="http://securechatnetwork.onion/">Secure Chat Network</a></td></tr>
-<tr><td width="33%">🧅 <a href="http://securechatpro.onion/">Secure Chat Pro</a></td><td width="33%">🧅 <a href="http://secureforumpro.onion/">Secure Forum Pro</a></td><td width="33%">🧅 <a href="http://w4ljqtyjnxinknz4hszn4bsof7zhfy5z2h4srfss4vvkoikiwz36o3id.onion/">Shadow Forum</a></td></tr>
-<tr><td width="33%">🧅 <a href="http://us3xsdrhmhk4h3bkuq7ttkp6pocs4726esycpgwtogrpu3nfjj6eroqd.onion">ShadowForums</a></td><td width="33%">🧅 <a href="http://snippetwtaasz6cid2he6vxcuwu3phck5uumidsbamkgmq3cuuydxiyd.onion/">Snippit Host</a></td><td width="33%">🧅 <a href="http://sonarmsnncc5yjmbjuqedcdemoerbhzf4fqg5xkdvhrg5iregzf3scid.onion/">Sonar</a></td></tr>
-<tr><td width="33%">🧅 <a href="http://csrinrutkb3tshptdctl5lyei4et35itl22qvk5ktdcat6aeavy6nhid.onion/forum/">SteamCommunity</a></td><td width="33%">🧅 <a href="http://strongerw2ise74v3duebgsvug4mehyhlpa7f6kfwnas7zofs3kov7yd.onion">StrongHold Paste</a></td><td width="33%">🧅 <a href="http://symbolbot4njamsezijiwckn4mxxztbuurj4rvwx2swkep7u7776j6ad.onion/">Symbol</a></td></tr>
-<tr><td width="33%">🧅 <a href="http://5b6kg6vyo4uk2w7y6eibyuhvpoxnkyaxkjqo72pomcbgbqfmenas3eqd.onion/">Systemli</a></td><td width="33%">🧅 <a href="http://4tdb2oju6nrrp77en6opmyfucvycs22y5ohuizfgjvbyjqjovltooyyd.onion/">Tempsend</a></td><td width="33%">🧅 <a href="http://paavlaytlfsqyvkg3yqj7hflfg5jw2jdg2fgkza5ruf6lplwseeqtvyd.onion/">The Hidden Wiki</a></td></tr>
-<tr><td width="33%"><a href="https://thehiddenwiki.org/">Thehiddenwiki</a></td><td width="33%">🧅 <a href="http://jnyfcg5ww6sa3f3a4tkp24ledcosat3jndme7tc5w2veqlzvhlcfg3qd.onion/">Topic Forum</a></td><td width="33%">🧅 <a href="http://torbooks.onion/">Tor Books</a></td></tr>
-<tr><td width="33%">🧅 <a href="http://torchatnetwork.onion/">Tor Chat Network</a></td><td width="33%">🧅 <a href="http://torchatpro.onion/">Tor Chat Pro</a></td><td width="33%">🧅 <a href="http://torcryptochat.onion/">Tor Crypto Chat</a></td></tr>
-<tr><td width="33%">🧅 <a href="http://torforumnetwork.onion/">Tor Forum Network</a></td><td width="33%">🧅 <a href="http://torforumpro.onion/">Tor Forum Pro</a></td><td width="33%">🧅 <a href="http://torlibrary.onion/">Tor Library</a></td></tr>
-<tr><td width="33%">🧅 <a href="http://torpastezr7464pevuvdjisbvaf4yqi4n7sgz7lkwgqwxznwy5duj4ad.onion/">Tor Paste</a></td><td width="33%">🧅 <a href="http://torvpnservice.onion/">Tor VPN</a></td><td width="33%">🧅 <a href="http://torvpnpro.onion/">Tor VPN Pro</a></td></tr>
-<tr><td width="33%">🧅 <a href="http://tortaxi7axhn2fv4j475a6blv7vwjtpieokolfnojwvkhsnj7sgctkqd.onion/">Tor.Taxi</a></td><td width="33%">🧅 <a href="http://tor66sewebgixwhcqfnp5inzp5x5uohhdy3kvtnyfxc2e5mxiuh34iid.onion/">Tor66</a></td><td width="33%">🧅 <a href="http://xmh57jrknzkhv6y3ls3ubitzfqnkrwxhopf5aygthi7d6rplyvk3noyd.onion/">Torch</a></td></tr>
-<tr><td width="33%">🧅 <a href="http://torchdeedp3i2jigzjdmfpn5ttjhthh5wbmda2rr3jvqjg5p77c54dqd.onion/">Torch</a></td><td width="33%">🧅 <a href="http://torlbmqwtudkorme6prgfpmsnile7ug2zm4u3ejpcncxuhpu4k2j4kyd.onion/">TorLand</a></td><td width="33%">🧅 <a href="http://o2yumlw2lxbwdtz6ph5beve7celspvf4suqmb3wf5thfjsn7d47wz6ad.onion/">TORMAX</a></td></tr>
-<tr><td width="33%">🧅 <a href="http://ajzhydyl3qmdy4qfqxz4ozkpgjxukyi2vwqjoxm2rwwvfq7nemckiqyd.onion/index.php">Ultrix</a></td><td width="33%">🧅 <a href="http://v3pastedgqlmo5aw7zdl4bz2xwo6aa6p5qsdadcrdm3qt5wbnfxau7ad.onion/">V3 Paste</a></td><td width="33%">🧅 <a href="http://pastebin7xxqwrjqae6uvfvvj2ky5eppwyuic3pbxeo6k3ncps4phcid.onion/">Yet Another</a></td></tr>
-<tr><td width="33%">🧅 <a href="http://sinatrammxfao6itbhj7e4r5f67brrwk6bbidkeukewrafrg36myytad.onion/">Yet Another Pastebin</a></td><td width="33%">🧅 <a href="http://zerobinf2vk2xsdhiqvidsah44bm6rty7d2kpuwykuxrl5clj7uryuad.onion/">ZeroBin.net</a></td><td></td></tr>
+<tr><td width="33%">🧅 <a href="http://gardeni2xtbqdpn3mndvod5rzewor2rlo2g5iuyniqwd7vbyt7cwcrqd.onion/index.php">Secret Garden</a></td><td width="33%">🧅 <a href="http://w4ljqtyjnxinknz4hszn4bsof7zhfy5z2h4srfss4vvkoikiwz36o3id.onion/">Shadow Forum</a></td><td width="33%">🧅 <a href="http://us3xsdrhmhk4h3bkuq7ttkp6pocs4726esycpgwtogrpu3nfjj6eroqd.onion">ShadowForums</a></td></tr>
+<tr><td width="33%">🧅 <a href="http://snippetwtaasz6cid2he6vxcuwu3phck5uumidsbamkgmq3cuuydxiyd.onion/">Snippit Host</a></td><td width="33%">🧅 <a href="http://sonarmsnncc5yjmbjuqedcdemoerbhzf4fqg5xkdvhrg5iregzf3scid.onion/">Sonar</a></td><td width="33%">🧅 <a href="http://csrinrutkb3tshptdctl5lyei4et35itl22qvk5ktdcat6aeavy6nhid.onion/forum/">SteamCommunity</a></td></tr>
+<tr><td width="33%">🧅 <a href="http://strongerw2ise74v3duebgsvug4mehyhlpa7f6kfwnas7zofs3kov7yd.onion">StrongHold Paste</a></td><td width="33%">🧅 <a href="http://symbolbot4njamsezijiwckn4mxxztbuurj4rvwx2swkep7u7776j6ad.onion/">Symbol</a></td><td width="33%">🧅 <a href="http://5b6kg6vyo4uk2w7y6eibyuhvpoxnkyaxkjqo72pomcbgbqfmenas3eqd.onion/">Systemli</a></td></tr>
+<tr><td width="33%">🧅 <a href="http://4tdb2oju6nrrp77en6opmyfucvycs22y5ohuizfgjvbyjqjovltooyyd.onion/">Tempsend</a></td><td width="33%">🧅 <a href="http://paavlaytlfsqyvkg3yqj7hflfg5jw2jdg2fgkza5ruf6lplwseeqtvyd.onion/">The Hidden Wiki</a></td><td width="33%"><a href="https://thehiddenwiki.org/">Thehiddenwiki</a></td></tr>
+<tr><td width="33%">🧅 <a href="http://jnyfcg5ww6sa3f3a4tkp24ledcosat3jndme7tc5w2veqlzvhlcfg3qd.onion/">Topic Forum</a></td><td width="33%">🧅 <a href="http://torpastezr7464pevuvdjisbvaf4yqi4n7sgz7lkwgqwxznwy5duj4ad.onion/">Tor Paste</a></td><td width="33%">🧅 <a href="http://tortaxi7axhn2fv4j475a6blv7vwjtpieokolfnojwvkhsnj7sgctkqd.onion/">Tor.Taxi</a></td></tr>
+<tr><td width="33%">🧅 <a href="http://tor66sewebgixwhcqfnp5inzp5x5uohhdy3kvtnyfxc2e5mxiuh34iid.onion/">Tor66</a></td><td width="33%">🧅 <a href="http://xmh57jrknzkhv6y3ls3ubitzfqnkrwxhopf5aygthi7d6rplyvk3noyd.onion/">Torch</a></td><td width="33%">🧅 <a href="http://torchdeedp3i2jigzjdmfpn5ttjhthh5wbmda2rr3jvqjg5p77c54dqd.onion/">Torch</a></td></tr>
+<tr><td width="33%">🧅 <a href="http://torlbmqwtudkorme6prgfpmsnile7ug2zm4u3ejpcncxuhpu4k2j4kyd.onion/">TorLand</a></td><td width="33%">🧅 <a href="http://o2yumlw2lxbwdtz6ph5beve7celspvf4suqmb3wf5thfjsn7d47wz6ad.onion/">TORMAX</a></td><td width="33%">🧅 <a href="http://ajzhydyl3qmdy4qfqxz4ozkpgjxukyi2vwqjoxm2rwwvfq7nemckiqyd.onion/index.php">Ultrix</a></td></tr>
+<tr><td width="33%">🧅 <a href="http://v3pastedgqlmo5aw7zdl4bz2xwo6aa6p5qsdadcrdm3qt5wbnfxau7ad.onion/">V3 Paste</a></td><td width="33%">🧅 <a href="http://pastebin7xxqwrjqae6uvfvvj2ky5eppwyuic3pbxeo6k3ncps4phcid.onion/">Yet Another</a></td><td width="33%">🧅 <a href="http://sinatrammxfao6itbhj7e4r5f67brrwk6bbidkeukewrafrg36myytad.onion/">Yet Another Pastebin</a></td></tr>
+<tr><td width="33%">🧅 <a href="http://zerobinf2vk2xsdhiqvidsah44bm6rty7d2kpuwykuxrl5clj7uryuad.onion/">ZeroBin.net</a></td><td></td><td></td></tr>
 </table>
 
 ---
@@ -1143,7 +1125,7 @@ Investigation directory — tools, feeds, and sources.
 
 ### Communications & SIGINT
 
-*18 entries* · [back to directory](#directory)
+*17 entries* · [back to directory](#directory)
 
 | Resource | About |
 |---|---|
@@ -1156,7 +1138,6 @@ Investigation directory — tools, feeds, and sources.
 | [HF Underground Forums](https://www.hfunderground.com/board) | Underground radio forum |
 | [High Frequency Coordination Conference](https://new.hfcc.org/index.php) | Official frequency schedules of shortwave broadcasters |
 | [KiwiSDR Network](http://rx.linkfanel.net) | Interactive map of KiwiSDR receivers for HF/VHF/UHF monitoring |
-| [Liveatc](http://liveatc.net) | Global live streams of air traffic control communications |
 | [MarineTraffic Radio (AIS Feeds)](https://www.marinetraffic.com) | Marine AIS transponder data and related VHF radio info |
 | [N2YO](https://www.n2yo.com) | Live satellite tracking and radio frequency info |
 | [Numbers Station Research & Archive](https://priyom.org) | Database and live schedule of known number stations |
@@ -1187,7 +1168,7 @@ Investigation directory — tools, feeds, and sources.
 
 ### Learning & Collections
 
-*91 entries* · [back to directory](#directory)
+*88 entries* · [back to directory](#directory)
 
 | Resource | About |
 |---|---|
@@ -1229,7 +1210,6 @@ Investigation directory — tools, feeds, and sources.
 | [Innocent Lives Foundation](https://www.innocentlivesfoundation.org/) | Identify perpetrators of child exploitation |
 | [Insecure](http://insecure.org/) | — |
 | [Intel 471 Podcasts](https://www.intel471.com/resources/podcasts) | Podcast by Intel 471 covering threat actor profiling, cybercrime intelligence, and… |
-| [Ip2Location — demo](http://www.ip2location.com/demo) | — |
 | [Ipaddress](http://ipaddress.com) | — |
 | [Ipleak](https://ipleak.net/) | — |
 | [jivoi/awesome-osint](https://github.com/jivoi/awesome-osint) | — |
@@ -1271,13 +1251,11 @@ Investigation directory — tools, feeds, and sources.
 | [The OSINTion Podcast](https://open.spotify.com/show/4AoEyXRpfQ3hzzcw8idd2p) | Podcast by The OSINTion focusing on OSINT tradecraft, investigations, and analyst… |
 | [The Pivot](https://www.maltego.com/categories/the-pivot-podcast/) | OSINT podcast interviewing professionals by Maltego |
 | [The World of Intelligence](https://open.spotify.com/show/00YnC7VESPyjXWUDafDnvP) | Podcast by Janes about open-source intelligence, defense analysis, and global… |
-| 🧅 [tmkloc6vhxos3nde.onion](http://tmkloc6vhxos3nde.onion) | — |
 | [Tools — tools listing](http://tools.kali.org/tools-listing) | — |
 | [Tools4Noobs — online tools](http://www.tools4noobs.com/online_tools/decrypt/) | — |
 | [Trace Labs OSINT VM & CTFs](https://www.tracelabs.org/) | Virtual machines and OSINT competitions |
 | [Vimeo — channels](https://vimeo.com/channels/fullscopesecurity) | — |
 | [Whatismyip](http://www.whatismyip.com/) | — |
-| 🧅 [Xenobite](http://5deqglhxcoy3gbx6.onion) | — |
 | [Yougetsignal](http://www.yougetsignal.com/) | — |
 | [YouTube / DEFCONConference](https://www.youtube.com/user/DEFCONConference) | — |
 | [YouTube / Hak5Darren](https://www.youtube.com/user/Hak5Darren) | — |
