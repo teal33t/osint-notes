@@ -4,7 +4,7 @@
 
 Investigation directory — tools, feeds, and sources.
 
-`1138` clearnet &nbsp;·&nbsp; `183` onion &nbsp;·&nbsp; August 2026
+`1139` clearnet &nbsp;·&nbsp; `183` onion &nbsp;·&nbsp; August 2026
 
 </div>
 
@@ -18,7 +18,7 @@ Investigation directory — tools, feeds, and sources.
 |---|---|
 | 👤 **People & Identity** (64) | [Email Investigation](#email-investigation) · [Usernames & People Search](#usernames-people-search) · [Documents & Files](#documents-files) |
 | 📱 **Social & Messaging** (278) | [Social Media Tools](#social-media-tools) · [X (Twitter) Accounts](#x-twitter-accounts) · [Telegram](#telegram) · [Discord](#discord) |
-| 🌐 **Network & Web** (249) | [Search Engines](#search-engines) · [Domains, IPs & Infrastructure](#domains-ips-infrastructure) · [Website Monitoring & Archives](#website-monitoring-archives) |
+| 🌐 **Network & Web** (250) | [Search Engines](#search-engines) · [Domains, IPs & Infrastructure](#domains-ips-infrastructure) · [Website Monitoring & Archives](#website-monitoring-archives) |
 | 🗺️ **Geospatial & Movement** (124) | [Maps & Geolocation](#maps-geolocation) · [Aviation](#aviation) · [Maritime](#maritime) · [Railways](#railways) |
 | 🖼️ **Media** (65) | [Images, Video & Forensics](#images-video-forensics) · [News & Media](#news-media) |
 | ⚖️ **Organizations & Records** (99) | [Business & Company Intelligence](#business-company-intelligence) · [Government & Legal](#government-legal) · [Academic & Research](#academic-research) |
@@ -460,7 +460,7 @@ Investigation directory — tools, feeds, and sources.
 
 ### Website Monitoring & Archives
 
-*103 entries* · [back to directory](#directory)
+*104 entries* · [back to directory](#directory)
 
 | Resource | About |
 |---|---|
@@ -537,6 +537,7 @@ Investigation directory — tools, feeds, and sources.
 | [robertdavidgraham/masscan](https://github.com/robertdavidgraham/masscan) | This is an Internet-scale port scanner. |
 | [saeeddhqan/Maryam](https://github.com/saeeddhqan/Maryam) | OWASP Maryam is a modular open-source framework based on OSINT and data gathering. |
 | [SavePageNow (Wayback)](https://web.archive.org/save) | Force snapshot into Wayback Machine |
+| [HackerMe](https://hackerme.ai/) | Free online website security scanner that checks a website from the outside and explains each finding in plain English with steps to fix it |
 | [Security Headers](https://securityheaders.com/) | There are services out there that will analyse the HTTP response headers of other… |
 | [SecurityTrails](https://securitytrails.com/) | Quickly and easily conduct cyber forensics, prevent brand attacks, digital fraud and… |
 | [Semrush](https://www.semrush.com/) | Do SEO, content marketing, competitor research, PPC and social media marketing from… |
