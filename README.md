@@ -774,6 +774,7 @@ Investigation directory — tools, feeds, and sources.
 | [Streamscharts](https://streamscharts.com/) | Track statistics of live streams |
 | [Stylesuxx — steganography](https://stylesuxx.github.io/steganography/) | — |
 | [TwitchTracker](https://twitchtracker.com/) | Analytics and tracking for Twitch channels |
+| [NoSub](https://nosubapp.com/) | Free no-signup browser player for available Twitch & Kick VODs and clips with synced replay chat, plus VOD availability checker and HLS M3U8 inspector |
 | [Video Reverse Search](https://videoreversesearch.com/) | Search selected video frames or a screenshot for matching web pages (freemium) |
 | [Vimeo Search](https://vimeo.com/search) | Search for videos on Vimeo. |
 | [Vincentqyw/image-matching-webui](https://github.com/Vincentqyw/image-matching-webui) | — |
