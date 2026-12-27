@@ -4,7 +4,7 @@
 
 Investigation directory — tools, feeds, and sources.
 
-`1146` clearnet &nbsp;·&nbsp; `131` onion &nbsp;·&nbsp; December 2026
+`1147` clearnet &nbsp;·&nbsp; `131` onion &nbsp;·&nbsp; December 2026
 
 </div>
 
@@ -17,7 +17,7 @@ Investigation directory — tools, feeds, and sources.
 | Area | Jump |
 |---|---|
 | 👤 **People & Identity** (66) | [Email Investigation](#email-investigation) · [Usernames & People Search](#usernames--people-search) · [Documents & Files](#documents--files) |
-| 📱 **Social & Messaging** (278) | [Social Media Tools](#social-media-tools) · [X (Twitter) Accounts](#x-twitter-accounts) · [Telegram](#telegram) · [Discord](#discord) |
+| 📱 **Social & Messaging** (279) | [Social Media Tools](#social-media-tools) · [X (Twitter) Accounts](#x-twitter-accounts) · [Telegram](#telegram) · [Discord](#discord) |
 | 🌐 **Network & Web** (250) | [Search Engines](#search-engines) · [Domains, IPs & Infrastructure](#domains-ips--infrastructure) · [Website Monitoring & Archives](#website-monitoring--archives) |
 | 🗺️ **Geospatial & Movement** (126) | [Maps & Geolocation](#maps--geolocation) · [Aviation](#aviation) · [Maritime](#maritime) · [Railways](#railways) |
 | 🖼️ **Media** (65) | [Images, Video & Forensics](#images-video--forensics) · [News & Media](#news--media) |
@@ -122,7 +122,7 @@ Investigation directory — tools, feeds, and sources.
 
 ### Social Media Tools
 
-*75 entries* · [back to directory](#directory)
+*76 entries* · [back to directory](#directory)
 
 | Resource | About |
 |---|---|
@@ -159,6 +159,7 @@ Investigation directory — tools, feeds, and sources.
 | [InstaDP](https://instastoriesviewer.com/instadp/) | View and download profile pictures |
 | [instaloader/instaloader](https://github.com/instaloader/instaloader) | Download posts, stories, metadata |
 | [Internect](https://internect.info/) | Resolves a Bluesky handle and shows the did (ID), name history, server info and… |
+| [iStoryTracker](https://istorytracker.com/) | Anonymous viewer and tracker for public Instagram Stories |
 | [JustAnotherArchivist/snscrape](https://github.com/JustAnotherArchivist/snscrape) | Scrape tweets, profiles, hashtags |
 | [Lucksi/LinkdTime](https://github.com/Lucksi/LinkdTime) | LinkedIn Timeline Generator |
 | [Mastodon Instances](https://instances.social/) | Fediverse OSINT |
