@@ -4,7 +4,7 @@
 
 Investigation directory — tools, feeds, and sources.
 
-`1146` clearnet &nbsp;·&nbsp; `131` onion &nbsp;·&nbsp; December 2026
+`1147` clearnet &nbsp;·&nbsp; `131` onion &nbsp;·&nbsp; December 2026
 
 </div>
 
@@ -20,7 +20,7 @@ Investigation directory — tools, feeds, and sources.
 | 📱 **Social & Messaging** (278) | [Social Media Tools](#social-media-tools) · [X (Twitter) Accounts](#x-twitter-accounts) · [Telegram](#telegram) · [Discord](#discord) |
 | 🌐 **Network & Web** (250) | [Search Engines](#search-engines) · [Domains, IPs & Infrastructure](#domains-ips--infrastructure) · [Website Monitoring & Archives](#website-monitoring--archives) |
 | 🗺️ **Geospatial & Movement** (126) | [Maps & Geolocation](#maps--geolocation) · [Aviation](#aviation) · [Maritime](#maritime) · [Railways](#railways) |
-| 🖼️ **Media** (65) | [Images, Video & Forensics](#images-video--forensics) · [News & Media](#news--media) |
+| 🖼️ **Media** (66) | [Images, Video & Forensics](#images-video--forensics) · [News & Media](#news--media) |
 | ⚖️ **Organizations & Records** (100) | [Business & Company Intelligence](#business--company-intelligence) · [Government & Legal](#government--legal) · [Academic & Research](#academic--research) |
 | 🛡️ **Threat Intelligence** (240) | [Malware, CTI & Feeds](#malware-cti--feeds) · [Forums](#forums) · [Tor & Hidden Services](#tor--hidden-services) |
 | 📚 **Reference** (152) | [Automation, Recon & AI](#automation-recon--ai) · [Communications & SIGINT](#communications--sigint) · [Reporting & Visualization](#reporting--visualization) · [Learning & Collections](#learning--collections) |
@@ -787,7 +787,7 @@ Investigation directory — tools, feeds, and sources.
 
 ### News & Media
 
-*16 entries* · [back to directory](#directory)
+*17 entries* · [back to directory](#directory)
 
 | Resource | About |
 |---|---|
@@ -799,6 +799,7 @@ Investigation directory — tools, feeds, and sources.
 | [Event Registry](https://eventregistry.org/) | AI-driven news aggregation and analysis |
 | [GDELT Project](https://www.gdeltproject.org/) | Global database of events, language, and tone in news media |
 | [Google News](https://news.google.com/) | Aggregated news across global sources |
+| [Google News Scraper (Apify)](https://apify.com/johnvc/googlenewsapi) | Unofficial Google News search API by keyword, location and time range, with JSON results (freemium) |
 | [LiveNewsNow](https://www.livenewsnow.com/) | Live streaming of news channels |
 | [Media Cloud](https://mediacloud.org/) | Research tool for analyzing online news |
 | [Mention](https://mention.com/en/) | Monitor mentions across news and social media (freemium) |
