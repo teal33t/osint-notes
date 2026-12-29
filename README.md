@@ -4,7 +4,7 @@
 
 Investigation directory — tools, feeds, and sources.
 
-`1147` clearnet &nbsp;·&nbsp; `131` onion &nbsp;·&nbsp; December 2026
+`1148` clearnet &nbsp;·&nbsp; `131` onion &nbsp;·&nbsp; December 2026
 
 </div>
 
@@ -16,7 +16,7 @@ Investigation directory — tools, feeds, and sources.
 
 | Area | Jump |
 |---|---|
-| 👤 **People & Identity** (66) | [Email Investigation](#email-investigation) · [Usernames & People Search](#usernames--people-search) · [Documents & Files](#documents--files) |
+| 👤 **People & Identity** (67) | [Email Investigation](#email-investigation) · [Usernames & People Search](#usernames--people-search) · [Documents & Files](#documents--files) |
 | 📱 **Social & Messaging** (279) | [Social Media Tools](#social-media-tools) · [X (Twitter) Accounts](#x-twitter-accounts) · [Telegram](#telegram) · [Discord](#discord) |
 | 🌐 **Network & Web** (250) | [Search Engines](#search-engines) · [Domains, IPs & Infrastructure](#domains-ips--infrastructure) · [Website Monitoring & Archives](#website-monitoring--archives) |
 | 🗺️ **Geospatial & Movement** (126) | [Maps & Geolocation](#maps--geolocation) · [Aviation](#aviation) · [Maritime](#maritime) · [Railways](#railways) |
@@ -57,7 +57,7 @@ Investigation directory — tools, feeds, and sources.
 
 ### Usernames & People Search
 
-*41 entries* · [back to directory](#directory)
+*42 entries* · [back to directory](#directory)
 
 | Resource | About |
 |---|---|
@@ -81,6 +81,7 @@ Investigation directory — tools, feeds, and sources.
 | [Names Directory](https://namesdir.com/) | Namesdir is a simple web tool to list most of the existing first names for a surname… |
 | [Names — people](http://names.igopaygo.com/people/fake_person) | — |
 | [Omail — leads](https://omail.io/leads/) | Search email, phone by domain name. |
+| [OSINT.SX](https://osint.sx/) | Find accounts by email, phone number or username, with profile details (paid) |
 | [p1ngul1n0/blackbird](https://github.com/p1ngul1n0/blackbird) | Alternative username search engine |
 | [Pipl](https://pipl.com/) | Commercial people search & enrichment |
 | [Receive-Sms-Now](http://receive-sms-now.com/) | — |
