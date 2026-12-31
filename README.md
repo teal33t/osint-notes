@@ -4,7 +4,7 @@
 
 Investigation directory — tools, feeds, and sources.
 
-`1147` clearnet &nbsp;·&nbsp; `131` onion &nbsp;·&nbsp; December 2026
+`1155` clearnet &nbsp;·&nbsp; `131` onion &nbsp;·&nbsp; December 2026
 
 </div>
 
@@ -22,7 +22,7 @@ Investigation directory — tools, feeds, and sources.
 | 🗺️ **Geospatial & Movement** (126) | [Maps & Geolocation](#maps--geolocation) · [Aviation](#aviation) · [Maritime](#maritime) · [Railways](#railways) |
 | 🖼️ **Media** (66) | [Images, Video & Forensics](#images-video--forensics) · [News & Media](#news--media) |
 | ⚖️ **Organizations & Records** (100) | [Business & Company Intelligence](#business--company-intelligence) · [Government & Legal](#government--legal) · [Academic & Research](#academic--research) |
-| 🛡️ **Threat Intelligence** (240) | [Malware, CTI & Feeds](#malware-cti--feeds) · [Forums](#forums) · [Tor & Hidden Services](#tor--hidden-services) |
+| 🛡️ **Threat Intelligence** (248) | [Malware, CTI & Feeds](#malware-cti--feeds) · [Blockchain & Cryptocurrency](#blockchain--cryptocurrency) · [Forums](#forums) · [Tor & Hidden Services](#tor--hidden-services) |
 | 📚 **Reference** (152) | [Automation, Recon & AI](#automation-recon--ai) · [Communications & SIGINT](#communications--sigint) · [Reporting & Visualization](#reporting--visualization) · [Learning & Collections](#learning--collections) |
 
 ---
@@ -1002,6 +1002,21 @@ Investigation directory — tools, feeds, and sources.
 | [x64dbg](https://x64dbg.com/) | Open-source Windows debugger for malware analysis |
 | [YARA](https://virustotal.github.io/yara/) | Pattern-matching engine for malware detection and classification |
 | [YETI](https://yeti-platform.github.io/) | Framework for storing and correlating threat data |
+
+### Blockchain & Cryptocurrency
+
+*8 entries* · [back to directory](#directory)
+
+| Resource | About |
+|---|---|
+| [Blockchair](https://blockchair.com/) | Multi-chain block explorer and search for addresses, transactions and blocks |
+| [Breadcrumbs](https://www.breadcrumbs.app/) | Visual tracing of fund flows between addresses on Bitcoin and EVM chains |
+| [Chainabuse](https://chainabuse.com/) | Community reports of scam and fraud addresses across blockchains |
+| [Etherscan](https://etherscan.io/) | Ethereum explorer: addresses, transactions, tokens and contract source |
+| [mempool.space](https://mempool.space/) | Bitcoin explorer showing unconfirmed transactions, blocks and fees |
+| [Nanexplorer](https://nanexplorer.com/) | Nano (XNO) explorer: accounts, blocks and transaction history |
+| [WalletExplorer](https://www.walletexplorer.com/) | Bitcoin address clustering that groups addresses into wallets and services |
+| [xmrchain.net](https://xmrchain.net/) | Monero explorer for blocks, transactions and the mempool |
 
 ### Forums
 
