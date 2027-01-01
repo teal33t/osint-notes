@@ -732,7 +732,7 @@ Investigation directory — tools, feeds, and sources.
 
 ### Images, Video & Forensics
 
-*49 entries* · [back to directory](#directory)
+*50 entries* · [back to directory](#directory)
 
 | Resource | About |
 |---|---|
@@ -763,6 +763,7 @@ Investigation directory — tools, feeds, and sources.
 | [InVID/WeVerify](https://www.invid-project.eu/tools-and-services/invid-verification-plugin/) | Browser plugin for video verification and analysis |
 | [IZITRU](http://www.izitru.com/) | Authenticate photo originality (legacy, limited availability) |
 | [Jimpl](https://jimpl.com/) | Uncover hidden metadata from your photos. |
+| [Max Intel Video Person Tracker](https://maxintel.org/video-person-tracker.html) | Finds each person in a video and lists every appearance by timestamp. Runs in the browser, no upload |
 | [Mever — forensics](https://mever.iti.gr/forensics/) | — |
 | [Online OCR](https://www.sodapdf.com/ocr-pdf/) | 1. |
 | [Onlineocr](https://www.onlineocr.net/) | Picture to text converter allows you to extract text from image or convert PDF to… |
